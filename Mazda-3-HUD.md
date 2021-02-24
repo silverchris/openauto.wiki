@@ -20,3 +20,4 @@
 |mx25l12835 | SPI NOR FLASH 128MBIT| |
 |MB91F577BHS|32-bit Microcontroller||
 |TPS65320B| TPS65320-Q140-V Step-DownConverterWith Eco-mode™ and LDO Regulator|https://www.ti.com/lit/ds/symlink/tps65320-q1.pdf|
+|A1764| Dual N Channel MOSFET||

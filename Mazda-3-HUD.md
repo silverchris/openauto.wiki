@@ -17,3 +17,5 @@
 |--|--------|------|
 |VGV641| Graphics Controller| https://device.yamaha.com/en/lsi/products/graphic_controller/images/PBGV641A-001-02-e.pdf |
 |tja1042| CAN Bus transceiver| | 
+|mx25l12835 | SPI NOR FLASH 128MBIT| |
+|MB91F577BHS|32-bit Microcontroller||

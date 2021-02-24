@@ -12,3 +12,7 @@
 |10| |
 |11| |
 |12| |
+
+|IC| Purpose|
+|--|--------|
+|VGV641| Graphics Controller|

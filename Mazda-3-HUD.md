@@ -13,6 +13,7 @@
 |11| |
 |12| |
 
-|IC| Purpose|
-|--|--------|
-|VGV641| Graphics Controller|
+|IC| Purpose| Info |
+|--|--------|------|
+|VGV641| Graphics Controller| https://device.yamaha.com/en/lsi/products/graphic_controller/images/PBGV641A-001-02-e.pdf |
+|tja1042| CAN Bus transceiver| | 

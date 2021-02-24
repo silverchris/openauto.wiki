@@ -19,3 +19,4 @@
 |tja1042| CAN Bus transceiver| | 
 |mx25l12835 | SPI NOR FLASH 128MBIT| |
 |MB91F577BHS|32-bit Microcontroller||
+|TPS65320B| TPS65320-Q140-V Step-DownConverterWith Eco-mode™ and LDO Regulator||

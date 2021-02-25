@@ -24,4 +24,4 @@
 
 
 ### Commands
-start HUD ``cansend can0 202#087B000000001983``
+start HUD ``cansend can0 202#0800000000001983`` (HUD seems to open as soon as the engine RPMs cross 500)

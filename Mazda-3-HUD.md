@@ -21,3 +21,7 @@
 |MB91F577BHS|32-bit Microcontroller||
 |TPS65320B| TPS65320-Q140-V Step-DownConverterWith Eco-mode™ and LDO Regulator|https://www.ti.com/lit/ds/symlink/tps65320-q1.pdf|
 |A1764| Dual N Channel MOSFET||
+
+
+### Commands
+start HUD ``cansend can0 202#087B000000001983``
